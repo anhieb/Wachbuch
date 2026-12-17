@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Wachbuch.App/Wachbuch.App.csproj" />
+  <Project Path="Wachbuch.Application/Wachbuch.Application.csproj" />
+  <Project Path="Wachbuch.Domain/Wachbuch.Domain.csproj" />
+  <Project Path="Wachbuch.Infrastructure/Wachbuch.Infrastructure.csproj" />
+  <Project Path="Wachbuch.Tests/Wachbuch.Tests.csproj" />
+</Solution>

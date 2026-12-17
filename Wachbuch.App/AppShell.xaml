@@ -1,0 +1,11 @@
+<Shell
+    x:Class="Wachbuch.App.AppShell"
+    xmlns:local="clr-namespace:Wachbuch.App"
+    Title="Wachbuch.App">
+
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+
+</Shell>
