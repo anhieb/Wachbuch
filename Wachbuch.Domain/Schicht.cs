@@ -17,6 +17,11 @@ public class Schicht
 
     public void Beenden(DateTimeOffset ende)
     {
+        if (ende <= Beginn)
+        {
+            throw new ArgumentException("Das Ende muss nach dem Beginn liegen.");
+        }
+
         Ende = ende;
     }
 }
