@@ -21,6 +21,7 @@
   <ItemGroup>
     <ProjectReference Include="..\Wachbuch.Domain\Wachbuch.Domain.csproj" />
     <ProjectReference Include="..\Wachbuch.Application\Wachbuch.Application.csproj" />
+    <ProjectReference Include="..\Wachbuch.Infrastructure\Wachbuch.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>

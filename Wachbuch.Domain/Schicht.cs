@@ -1,13 +1,27 @@
-namespace Wachbuch.Domain;
+﻿namespace Wachbuch.Domain;
 
 public class Schicht
 {
+    // Neue Schicht beginnen
     public Schicht(string fahrzeug, DateTimeOffset beginn)
+        : this(Guid.NewGuid(), fahrzeug, beginn, null)
     {
-        Fahrzeug = fahrzeug;
-        Beginn = beginn;
     }
 
+    // Gespeicherte Schicht wiederherstellen
+    public Schicht(Guid id, string fahrzeug, DateTimeOffset beginn, DateTimeOffset? ende)
+    {
+        Id = id;
+        Fahrzeug = fahrzeug;
+        Beginn = beginn;
+
+        if (ende is not null)
+        {
+            Beenden(ende.Value);
+        }
+    }
+
+    public Guid Id { get; }
     public string Fahrzeug { get; }
     public DateTimeOffset Beginn { get; }
 
